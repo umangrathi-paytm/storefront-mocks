@@ -1,0 +1,1078 @@
+{
+    "error_code": "",
+    "error_message": "",
+    "data": {
+        "digital": {
+            "page_id": 88888,
+            "page_name": "Search Storefront",
+            "item_count": 26,
+            "ga_key": "Search Screen",
+            "vertical_name": "Search",
+            "experiment": {
+                "id": "4#10#17",
+                "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+            },
+            "context": {
+                "user": {
+                    "user_id": "1655167"
+                },
+                "request_id": "e9ced431-cad4-40cb-87cb-525f21ad995b"
+            },
+            "page": [
+                {
+                    "id": 100,
+                    "views": [
+                        {
+                            "id": 100,
+                            "type": "shortcut-widget",
+                            "title": "Did you mean?",
+                            "items": [
+                                {
+                                    "id": 10019366,
+                                    "name": "Paytm Postpaid",
+                                    "url": "paytmmp://search?user_query=Paytm Postpaid",
+                                    "url_type": "embed",
+                                    "seourl": "paytmmp://search?user_query=Paytm Postpaid",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1098338/1663046617934.png",
+                                    "layout": {
+                                        "bg_color": "#ffffff",
+                                        "label_bgcolor": "#F4F5F7"
+                                    },
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    },
+                                    "custom_properties": {
+                                        "search_history": false
+                                    }
+                                },
+                                {
+                                    "id": 10018585,
+                                    "name": "Paytm Gold",
+                                    "url": "paytmmp://search?user_query=Paytm Gold",
+                                    "url_type": "embed",
+                                    "seourl": "paytmmp://search?user_query=Paytm Gold",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1098338/1663046617934.png",
+                                    "layout": {
+                                        "bg_color": "#ffffff",
+                                        "label_bgcolor": "#F4F5F7"
+                                    },
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    },
+                                    "custom_properties": {
+                                        "search_history": false
+                                    }
+                                },
+                                {
+                                    "id": 10026313,
+                                    "name": "Manage Paytm FASTag",
+                                    "url": "paytmmp://search?user_query=Manage Paytm FASTag",
+                                    "url_type": "embed",
+                                    "seourl": "paytmmp://search?user_query=Manage Paytm FASTag",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1098338/1663046617934.png",
+                                    "layout": {
+                                        "bg_color": "#ffffff",
+                                        "label_bgcolor": "#F4F5F7"
+                                    },
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    },
+                                    "custom_properties": {
+                                        "search_history": false
+                                    }
+                                },
+                                {
+                                    "id": 10018582,
+                                    "name": "Paytm Service Agent",
+                                    "url": "paytmmp://search?user_query=Paytm Service Agent",
+                                    "url_type": "embed",
+                                    "seourl": "paytmmp://search?user_query=Paytm Service Agent",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1098338/1663046617934.png",
+                                    "layout": {
+                                        "bg_color": "#ffffff",
+                                        "label_bgcolor": "#F4F5F7"
+                                    },
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    },
+                                    "custom_properties": {
+                                        "search_history": false
+                                    }
+                                },
+                                {
+                                    "id": 10018580,
+                                    "name": "Paytm Money",
+                                    "url": "paytmmp://search?user_query=Paytm Money",
+                                    "url_type": "embed",
+                                    "seourl": "paytmmp://search?user_query=Paytm Money",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1098338/1663046617934.png",
+                                    "layout": {
+                                        "bg_color": "#ffffff",
+                                        "label_bgcolor": "#F4F5F7"
+                                    },
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    },
+                                    "custom_properties": {
+                                        "search_history": false
+                                    }
+                                },
+                                {
+                                    "id": 10018590,
+                                    "name": "Paytm First Membership",
+                                    "url": "paytmmp://search?user_query=Paytm First Membership",
+                                    "url_type": "embed",
+                                    "seourl": "paytmmp://search?user_query=Paytm First Membership",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1098338/1663046617934.png",
+                                    "layout": {
+                                        "bg_color": "#ffffff",
+                                        "label_bgcolor": "#F4F5F7"
+                                    },
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    },
+                                    "custom_properties": {
+                                        "search_history": false
+                                    }
+                                },
+                                {
+                                    "id": 10026322,
+                                    "name": "Paytm Health",
+                                    "url": "paytmmp://search?user_query=Paytm Health",
+                                    "url_type": "embed",
+                                    "seourl": "paytmmp://search?user_query=Paytm Health",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1098338/1663046617934.png",
+                                    "layout": {
+                                        "bg_color": "#ffffff",
+                                        "label_bgcolor": "#F4F5F7"
+                                    },
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    },
+                                    "custom_properties": {
+                                        "search_history": false
+                                    }
+                                },
+                                {
+                                    "id": 10020310,
+                                    "name": "Change Paytm Bank Passcode",
+                                    "url": "paytmmp://search?user_query=Change Paytm Bank Passcode",
+                                    "url_type": "embed",
+                                    "seourl": "paytmmp://search?user_query=Change Paytm Bank Passcode",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1098338/1663046617934.png",
+                                    "layout": {
+                                        "bg_color": "#ffffff",
+                                        "label_bgcolor": "#F4F5F7"
+                                    },
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    },
+                                    "custom_properties": {
+                                        "search_history": false
+                                    }
+                                },
+                                {
+                                    "id": 10051851,
+                                    "name": "PaytmMyBills",
+                                    "url": "paytmmp://search?user_query=PaytmMyBills",
+                                    "url_type": "embed",
+                                    "seourl": "paytmmp://search?user_query=PaytmMyBills",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1098338/1663046617934.png",
+                                    "layout": {
+                                        "bg_color": "#ffffff",
+                                        "label_bgcolor": "#F4F5F7"
+                                    },
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    },
+                                    "custom_properties": {
+                                        "search_history": false
+                                    }
+                                },
+                                {
+                                    "id": 100303670,
+                                    "name": "Paytm Security Shield",
+                                    "url": "paytmmp://search?user_query=Paytm Security Shield",
+                                    "url_type": "embed",
+                                    "seourl": "paytmmp://search?user_query=Paytm Security Shield",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1098338/1663046617934.png",
+                                    "layout": {
+                                        "bg_color": "#ffffff",
+                                        "label_bgcolor": "#F4F5F7"
+                                    },
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    },
+                                    "custom_properties": {
+                                        "search_history": false
+                                    }
+                                }
+                            ],
+                            "experiment": {
+                                "id": "4#10#17",
+                                "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                            },
+                            "search_term": "paytm"
+                        }
+                    ]
+                },
+                {
+                    "id": 9,
+                    "views": [
+                        {
+                            "type": "smart-icon-grid-4xn",
+                            "id": 9,
+                            "title": "Services",
+                            "items": [
+                                {
+                                    "id": 19555,
+                                    "name": "Paytm Gold",
+                                    "title": "",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3173660/27130117793142308.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://mini-app?aId=049b62ee27a8492e9e83e0ece112b454&data=eyJwYXJhbXMiOiIiLCJwYXRoIjoiIiwic3BhcmFtcyI6eyJwdWxsUmVmcmVzaCI6ZmFsc2UsImNhblB1bGxEb3duIjpmYWxzZSwic2hvd1RpdGxlQmFyIjpmYWxzZX19&utm_source=ondeck&utm_medium=icon&utm_campaign=search_25feb",
+                                        "label": "Select"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://mini-app?aId=049b62ee27a8492e9e83e0ece112b454&data=eyJwYXJhbXMiOiIiLCJwYXRoIjoiIiwic3BhcmFtcyI6eyJwdWxsUmVmcmVzaCI6ZmFsc2UsImNhblB1bGxEb3duIjpmYWxzZSwic2hvd1RpdGxlQmFyIjpmYWxzZX19&utm_source=ondeck&utm_medium=icon&utm_campaign=search_25feb",
+                                    "ga_category": "PaytmGold",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 19366,
+                                    "name": "Paytm Postpaid",
+                                    "title": "",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3181201/27930667950185269.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://mini-app?aId=f3fa36bde9af49cfb8d4adc8f1738bab&data=ewogICJwYXRoIjogIi9sZW5kaW5nLWxvYy9pbmRleC5odG1sIiwKICAicGFyYW1zIjogIj9wcm9kdWN0VHlwZT1sb2MiLAogInNwYXJhbXMiOiB7CiAgICAic2hvd1RpdGxlQmFyIjogZmFsc2UsCiAgICAiY2FuUHVsbERvd24iOiBmYWxzZQogIH0KfQ==&utm_source=Searchbar&utm_medium=Paytm_search&utm_campaign=postpaid",
+                                        "label": "Select"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://mini-app?aId=f3fa36bde9af49cfb8d4adc8f1738bab&data=ewogICJwYXRoIjogIi9sZW5kaW5nLWxvYy9pbmRleC5odG1sIiwKICAicGFyYW1zIjogIj9wcm9kdWN0VHlwZT1sb2MiLAogInNwYXJhbXMiOiB7CiAgICAic2hvd1RpdGxlQmFyIjogZmFsc2UsCiAgICAiY2FuUHVsbERvd24iOiBmYWxzZQogIH0KfQ==&utm_source=Searchbar&utm_medium=Paytm_search&utm_campaign=postpaid",
+                                    "ga_category": "ConsumerLending",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 19359,
+                                    "name": "Paytm Money",
+                                    "title": "",
+                                    "image_url": "https://assetscdn1.paytm.com/images/wap/production/20250425/1745576636199.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://paytmmoney/stocks?utm_source=MINI&utm_medium=Search_Icon&utm_campaign=19359_PaytmMoney",
+                                        "label": "Select"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://paytmmoney/stocks?utm_source=MINI&utm_medium=Search_Icon&utm_campaign=19359_PaytmMoney",
+                                    "ga_category": "PaytmMoney",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 26322,
+                                    "name": "Paytm Health",
+                                    "title": "",
+                                    "image_url": "https://assetscdn1.paytm.com/images/wap/production/20250425/1745576539172.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://mini-app?aId=66d29aa574e3c99d9a2e4340c9e41b89a5493eb6&data=eyJzcGFyYW1zIjp7ImNhblB1bGxEb3duIjpmYWxzZSwicHVsbFJlZnJlc2giOmZhbHNlLCJzaG93VGl0bGVCYXIiOmZhbHNlfSwicGFyYW1zIjoiP3NGSUQ9UGF5dG0tSGVhbHRoLTImaWQ9In0=",
+                                        "label": "Select"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://mini-app?aId=66d29aa574e3c99d9a2e4340c9e41b89a5493eb6&data=eyJzcGFyYW1zIjp7ImNhblB1bGxEb3duIjpmYWxzZSwicHVsbFJlZnJlc2giOmZhbHNlLCJzaG93VGl0bGVCYXIiOmZhbHNlfSwicGFyYW1zIjoiP3NGSUQ9UGF5dG0tSGVhbHRoLTImaWQ9In0=",
+                                    "ga_category": "PaytmHealth",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 303670,
+                                    "name": "Paytm Security Shield",
+                                    "title": "",
+                                    "image_url": "https://assetscdn1.paytm.com/images/wap/production/20250506/1746521525749.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://security_shield",
+                                        "label": "Select"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://security_shield",
+                                    "ga_category": "Services",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 353354,
+                                    "name": "Your Paytm Guide",
+                                    "title": "",
+                                    "image_url": "https://assetscdn1.paytm.com/images/wap/production/20250506/1746521528358.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://mini-app?aId=e97e4c9d1bbf460d85e3936bd57b197f&data=eyJwYXJhbXMiOiI/c2ZOYW1lPXBheXRtLWd1aWRlLWhvbWVwYWdlJnRpdGxlPVlvdXIgUGF5dG0gR3VpZGUiLCJwYXRoIjoiL3YxL2luZGV4Lmh0bWwjL3NmaDVwYWdlIn0=",
+                                        "label": "Select"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://mini-app?aId=e97e4c9d1bbf460d85e3936bd57b197f&data=eyJwYXJhbXMiOiI/c2ZOYW1lPXBheXRtLWd1aWRlLWhvbWVwYWdlJnRpdGxlPVlvdXIgUGF5dG0gR3VpZGUiLCJwYXRoIjoiL3YxL2luZGV4Lmh0bWwjL3NmaDVwYWdlIn0=",
+                                    "ga_category": "Services",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 26320,
+                                    "name": "Movie Tickets",
+                                    "title": "",
+                                    "image_url": "https://assetscdn1.paytm.com/images/wap/production/20250506/1746522698511.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://movietickets?url=https://paytm.com/movies",
+                                        "label": "Book Now"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://movietickets?url=https://paytm.com/movies",
+                                    "ga_category": "OCOCMovies",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 26362,
+                                    "name": "Bus",
+                                    "title": "",
+                                    "image_url": "https://assetscdn1.paytm.com/images/wap/production/20250506/1746522628437.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://busticket?url=https://paytm.com/bus-tickets$utm_source=HomeSearch$utm_medium=Bus$utm_campaign=26362",
+                                        "label": "Book"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://busticket?url=https://paytm.com/bus-tickets$utm_source=HomeSearch$utm_medium=Bus$utm_campaign=26362",
+                                    "ga_category": "Travel-",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                }
+                            ],
+                            "viewItems": [],
+                            "datasources": [],
+                            "meta_layout": {
+                                "border_color": "#e0e0e0"
+                            },
+                            "search_term": "paytm",
+                            "subtitle": "",
+                            "properties": {},
+                            "storefront_id": 9,
+                            "experiment": {
+                                "id": "4#10#17",
+                                "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                            },
+                            "view_tab": {
+                                "url": "paytmmp://local_vertical?url=https://digital-search.paytm.com/digital-search/v1/search?userQuery=paytm&v3=true&lat=37.7940&long=-122.4070&sectionId=9",
+                                "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3051814/22462693323270352.png",
+                                "type": "image"
+                            },
+                            "view_tag": "services"
+                        }
+                    ]
+                },
+                {
+                    "id": 15,
+                    "views": [
+                        {
+                            "type": "smart-icon-grid-4xn",
+                            "id": 15,
+                            "title": "Paytm Payments Bank",
+                            "items": [
+                                {
+                                    "id": 313454,
+                                    "name": "Payments Bank",
+                                    "title": "Open your account",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/2835707/1725564684705.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://sfpopup?url=https://storefront.paytm.com/v2/h/paytm-payments-bank",
+                                        "label": "Select"
+                                    },
+                                    "url_type": "embed",
+                                    "url": "paytmmp://sfpopup?url=https://storefront.paytm.com/v2/h/paytm-payments-bank",
+                                    "ga_category": "PaytmBankSavingAccount",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 26313,
+                                    "name": "Manage Paytm FASTag",
+                                    "title": "",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/983239/1659437817028.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://mini-app?aId=dcdb8651f559d43d96061bd7b6d0a940fe456b49&data=eyJwYXJhbXMiOiIiLCJwYXRoIjoiL21hbmFnZS1mYXN0YWciLCJzcGFyYW1zIjp7InNob3dTdGF0dXNCYXIiOnRydWUsInJlbmRlcldpdGhpblNhZmVBcmVhIjp0cnVlLCJzaG93VGl0bGVCYXIiOmZhbHNlfX0=&url=https://staging.paytm.com",
+                                        "label": "Select"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://mini-app?aId=dcdb8651f559d43d96061bd7b6d0a940fe456b49&data=eyJwYXJhbXMiOiIiLCJwYXRoIjoiL21hbmFnZS1mYXN0YWciLCJzcGFyYW1zIjp7InNob3dTdGF0dXNCYXIiOnRydWUsInJlbmRlcldpdGhpblNhZmVBcmVhIjp0cnVlLCJzaG93VGl0bGVCYXIiOmZhbHNlfX0=&url=https://staging.paytm.com",
+                                    "ga_category": "City Transit",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 20310,
+                                    "name": "Change Paytm Bank Passcode",
+                                    "title": "Secure access to your Paytm Bank account using a unique passcode",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/983239/1641814418849.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://payment_bank?featuretype=bank_landing",
+                                        "label": "Select"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://payment_bank?featuretype=bank_landing",
+                                    "ga_category": "PaytmBankSavingAccount",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 19567,
+                                    "name": "Wallet",
+                                    "title": "",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/983239/1641808800597.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://cash_wallet?featuretype=add_money&tab=wallet",
+                                        "label": "Select"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://cash_wallet?featuretype=add_money&tab=wallet",
+                                    "ga_category": "Wallet",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 26349,
+                                    "name": "KYC Status",
+                                    "title": "",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/product/A/AP/APPTEST-PRODUCTMERC95244396147A3/57.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://upgrade_wallet",
+                                        "label": "Select"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://upgrade_wallet",
+                                    "ga_category": "Services",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 19543,
+                                    "name": "Bank",
+                                    "title": "",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/338255/1554350170008.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://payment_bank?featuretype=without_pass&open_screen=device_binding_check",
+                                        "label": "Select"
+                                    },
+                                    "url_type": "embed",
+                                    "url": "paytmmp://payment_bank?featuretype=without_pass&open_screen=device_binding_check",
+                                    "ga_category": "PaytmBankSavingAccount",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 19538,
+                                    "name": "Open Savings Account",
+                                    "title": "",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/983239/1641967929039.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://payment_bank?featuretype=bank_landing&open_screen=bank",
+                                        "label": "Select"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://payment_bank?featuretype=bank_landing&open_screen=bank",
+                                    "ga_category": "PaytmBankSavingAccount",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 19529,
+                                    "name": "Debit Card Details",
+                                    "title": "",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/983239/1641967374077.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://payment_bank?featuretype=manage_debit",
+                                        "label": "Select"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://payment_bank?featuretype=manage_debit",
+                                    "ga_category": "PaytmBankSavingAccount",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                }
+                            ],
+                            "viewItems": [],
+                            "datasources": [],
+                            "meta_layout": {
+                                "border_color": "#e0e0e0"
+                            },
+                            "search_term": "paytm",
+                            "subtitle": "",
+                            "properties": {},
+                            "storefront_id": 9,
+                            "experiment": {
+                                "id": "4#10#17",
+                                "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                            },
+                            "view_tab": {
+                                "url": "paytmmp://local_vertical?url=https://digital-search.paytm.com/digital-search/v1/search?userQuery=paytm&v3=true&lat=37.7940&long=-122.4070&sectionId=15",
+                                "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3051814/22462693323270352.png",
+                                "type": "image"
+                            },
+                            "view_tag": "paytm payments bank"
+                        }
+                    ]
+                },
+                {
+                    "id": 70,
+                    "views": [
+                        {
+                            "type": "line-link-display",
+                            "id": 70,
+                            "title": "Money Transfer",
+                            "config": {
+                                "datasource_type": "vertical_search_formatting",
+                                "method": "search-mt",
+                                "max_items": 4
+                            },
+                            "meta_layout": {
+                                "border_color": "#e0e0e0"
+                            },
+                            "search_term": "paytm",
+                            "cta": {
+                                "url": "paytmmp://invoke?func=requestPermissions&permissions=android.permission.READ_CONTACTS&consent=&vertical=Search&screen=Search%20Screen&eventCategory=home_search_screen",
+                                "label": "Allow",
+                                "url_type": "embed",
+                                "text_color": "#00B8F5",
+                                "border_color": "#00B8F5"
+                            },
+                            "properties": {
+                                "max_rows": 2,
+                                "max_items_recent": 4,
+                                "row_split_offset": 9,
+                                "max_items_contact": 4,
+                                "item_type_circular": true,
+                                "storefront_ui_type": "v1"
+                            },
+                            "view_tab": {
+                                "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3051814/22462693323270352.png",
+                                "type": "image",
+                                "url": "paytmmp://local_vertical?url=https://digital-search.paytm.com/digital-search/v1/search?userQuery=paytm&v3=true&lat=37.7940&long=-122.4070&sectionId=70"
+                            },
+                            "view_tag": "money transfer"
+                        }
+                    ]
+                },
+                {
+                    "id": 52,
+                    "views": [
+                        {
+                            "type": "banner-2_0",
+                            "id": 52,
+                            "title": "Offers For You",
+                            "items": [
+                                {
+                                    "id": 388550,
+                                    "name": "Personal Loan",
+                                    "title": "Instant loan upto 15 lakh",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3204450/35668861404302583.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://mini-app?aId=8bb6637eb7bd4835b917107a3b0d380e&data=ewogICJwYXRoIjogIi9lMmUtZGlzdHJpYnV0aW9uL2luZGV4Lmh0bWwiLAogICJwYXJhbXMiOiAiP3Byb2R1Y3RUeXBlPXBsIiwKICJzcGFyYW1zIjogewogICAgInNob3dUaXRsZUJhciI6IGZhbHNlLAogICAgImNhblB1bGxEb3duIjogZmFsc2UKICB9Cn0=&utm_source=pl_search&utm_medium=pl_search_banner2_0&utm_campaign=pl_growth_new_ui_search_banner2_0",
+                                        "label": "Select"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://mini-app?aId=8bb6637eb7bd4835b917107a3b0d380e&data=ewogICJwYXRoIjogIi9lMmUtZGlzdHJpYnV0aW9uL2luZGV4Lmh0bWwiLAogICJwYXJhbXMiOiAiP3Byb2R1Y3RUeXBlPXBsIiwKICJzcGFyYW1zIjogewogICAgInNob3dUaXRsZUJhciI6IGZhbHNlLAogICAgImNhblB1bGxEb3duIjogZmFsc2UKICB9Cn0=&utm_source=pl_search&utm_medium=pl_search_banner2_0&utm_campaign=pl_growth_new_ui_search_banner2_0",
+                                    "ga_category": "Ads",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                }
+                            ],
+                            "viewItems": [],
+                            "datasources": [],
+                            "meta_layout": {
+                                "border_color": "#e0e0e0"
+                            },
+                            "search_term": "paytm",
+                            "subtitle": "",
+                            "properties": {},
+                            "storefront_id": 7,
+                            "experiment": {
+                                "id": "4#10#17",
+                                "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                            },
+                            "view_tag": "offers for you"
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "views": [
+                        {
+                            "type": "smart-icon-grid-4xn",
+                            "id": 3,
+                            "title": "Mini App Store",
+                            "items": [
+                                {
+                                    "id": 51851,
+                                    "name": "PaytmMyBills",
+                                    "title": "PaytmMyBills",
+                                    "image_url": "https://developerminiapp.paytm.com/miniapps/icons/dfad1cb37f834ce3b3d6300307278a72-logo-icon_2022-08-08T11:12:59.299.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://mini-app?aId=dfad1cb37f834ce3b3d6300307278a72&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9fQ==",
+                                        "label": "dfad1cb37f834ce3b3d6300307278a72"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://mini-app?aId=dfad1cb37f834ce3b3d6300307278a72&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9fQ==",
+                                    "ga_category": "PaytmMiniApps",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                }
+                            ],
+                            "viewItems": [],
+                            "datasources": [],
+                            "meta_layout": {
+                                "border_color": "#e0e0e0"
+                            },
+                            "search_term": "paytm",
+                            "subtitle": "",
+                            "properties": {},
+                            "storefront_id": 9,
+                            "experiment": {
+                                "id": "4#10#17",
+                                "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                            },
+                            "view_tag": "mini app store"
+                        }
+                    ]
+                },
+                {
+                    "id": 33,
+                    "views": [
+                        {
+                            "type": "line-link-display",
+                            "id": 33,
+                            "title": "How To",
+                            "items": [
+                                {
+                                    "id": 352465,
+                                    "name": "Pay Your Water Bill",
+                                    "title": "Master online water bill payments with Paytm!",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/2386145/1703046811227.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://mini-app?aId=f6355104b6f3403c9515efda2357720c&data=eyJwYXRoIjoiL3YxL2luZGV4Lmh0bWwjL2FydGljbGVzL3BheS15b3VyLXdhdGVyLWJpbGwifQ==",
+                                        "label": "Select"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://mini-app?aId=f6355104b6f3403c9515efda2357720c&data=eyJwYXRoIjoiL3YxL2luZGV4Lmh0bWwjL2FydGljbGVzL3BheS15b3VyLXdhdGVyLWJpbGwifQ==",
+                                    "ga_category": "RechargeUtilities",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 358750,
+                                    "name": "Use your scratch cards",
+                                    "title": "Get rewarded every time you pay using Paytm",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/2450133/1705641198683.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://mini-app?aId=f6355104b6f3403c9515efda2357720c&data=eyJwYXRoIjoiL3YxL2luZGV4Lmh0bWwjL2FydGljbGVzL3VzZS1zY3JhdGNoLWNhcmRzIn0=",
+                                        "label": "View"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://mini-app?aId=f6355104b6f3403c9515efda2357720c&data=eyJwYXRoIjoiL3YxL2luZGV4Lmh0bWwjL2FydGljbGVzL3VzZS1zY3JhdGNoLWNhcmRzIn0=",
+                                    "ga_category": "Cashback",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 352460,
+                                    "name": "Pay Your Gas Bill",
+                                    "title": "Stay stress-free with Paytm's automated bill reminders",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/2386145/1703046782964.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://mini-app?aId=f6355104b6f3403c9515efda2357720c&data=eyJwYXRoIjoiL3YxL2luZGV4Lmh0bWwjL2FydGljbGVzL2NoZWNrLWdhcy1iaWxscy1vbmxpbmUifQ==",
+                                        "label": "View"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://mini-app?aId=f6355104b6f3403c9515efda2357720c&data=eyJwYXRoIjoiL3YxL2luZGV4Lmh0bWwjL2FydGljbGVzL2NoZWNrLWdhcy1iaWxscy1vbmxpbmUifQ==",
+                                    "ga_category": "RechargeUtilities",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 352419,
+                                    "name": "Link Your Bank Account",
+                                    "title": "Learn how & enjoy UPI with Paytm",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/2386145/1703046647900.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://mini-app?aId=f6355104b6f3403c9515efda2357720c&data=eyJwYXRoIjoiL3YxL2luZGV4Lmh0bWwjL2FydGljbGVzL2xpbmstYmFuay1hY2NvdW50In0=",
+                                        "label": "View"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://mini-app?aId=f6355104b6f3403c9515efda2357720c&data=eyJwYXRoIjoiL3YxL2luZGV4Lmh0bWwjL2FydGljbGVzL2xpbmstYmFuay1hY2NvdW50In0=",
+                                    "ga_category": "UPI Money Transfer",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 352461,
+                                    "name": "Pay Your Credit Card Bill",
+                                    "title": "Paytm's guide to effortless credit card bill payments",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/2386145/1703046692807.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://mini-app?aId=f6355104b6f3403c9515efda2357720c&data=eyJwYXRoIjoiL3YxL2luZGV4Lmh0bWwjL2FydGljbGVzL3BheS15b3VyLWNyZWRpdC1jYXJkLWJpbGwifQ==",
+                                        "label": "View"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://mini-app?aId=f6355104b6f3403c9515efda2357720c&data=eyJwYXRoIjoiL3YxL2luZGV4Lmh0bWwjL2FydGljbGVzL3BheS15b3VyLWNyZWRpdC1jYXJkLWJpbGwifQ==",
+                                    "ga_category": "RechargeUtilities",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 352418,
+                                    "name": "Split Bills With Your Friends",
+                                    "title": "Learn how to split bills on Paytm & simplify your expenses",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/2386145/1703046466346.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://mini-app?aId=f6355104b6f3403c9515efda2357720c&data=eyJwYXRoIjoiL3YxL2luZGV4Lmh0bWwjL2FydGljbGVzL3NwbGl0LWJpbGwtd2l0aC15b3VyLWZyaWVuZHMifQ==",
+                                        "label": "View"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://mini-app?aId=f6355104b6f3403c9515efda2357720c&data=eyJwYXRoIjoiL3YxL2luZGV4Lmh0bWwjL2FydGljbGVzL3NwbGl0LWJpbGwtd2l0aC15b3VyLWZyaWVuZHMifQ==",
+                                    "ga_category": "UPI Money Transfer",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 352422,
+                                    "name": "Transfer Money Using UPI",
+                                    "title": "Transact anytime, anywhere with UPI on Paytm",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/2386145/1703046466347.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://mini-app?aId=f6355104b6f3403c9515efda2357720c&data=eyJwYXRoIjoiL3YxL2luZGV4Lmh0bWwjL2FydGljbGVzL3RyYW5zZmVyLW1vbmV5LXVzaW5nLXVwaSJ9",
+                                        "label": "View"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://mini-app?aId=f6355104b6f3403c9515efda2357720c&data=eyJwYXRoIjoiL3YxL2luZGV4Lmh0bWwjL2FydGljbGVzL3RyYW5zZmVyLW1vbmV5LXVzaW5nLXVwaSJ9",
+                                    "ga_category": "UPI Money Transfer",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                },
+                                {
+                                    "id": 352420,
+                                    "name": "Create your UPI PIN",
+                                    "title": "Unlock hassle-free digital payments with UPI on Paytm",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/2386145/1703046387097.png",
+                                    "subtitle": "",
+                                    "cta": {
+                                        "url": "paytmmp://mini-app?aId=f6355104b6f3403c9515efda2357720c&data=eyJwYXRoIjoiL3YxL2luZGV4Lmh0bWwjL2FydGljbGVzL2NyZWF0ZS15b3VyLXVwaS1waW4ifQ==",
+                                        "label": "View"
+                                    },
+                                    "url_type": "",
+                                    "url": "paytmmp://mini-app?aId=f6355104b6f3403c9515efda2357720c&data=eyJwYXRoIjoiL3YxL2luZGV4Lmh0bWwjL2FydGljbGVzL2NyZWF0ZS15b3VyLXVwaS1waW4ifQ==",
+                                    "ga_category": "UPI Money Transfer",
+                                    "seourl": "",
+                                    "properties": {},
+                                    "layout": {},
+                                    "experiment": {
+                                        "id": "4#10#17",
+                                        "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                                    }
+                                }
+                            ],
+                            "viewItems": [],
+                            "datasources": [],
+                            "meta_layout": {
+                                "border_color": "#e0e0e0"
+                            },
+                            "search_term": "paytm",
+                            "subtitle": "",
+                            "properties": {},
+                            "storefront_id": 10,
+                            "experiment": {
+                                "id": "4#10#17",
+                                "bucket_label": "popular_boost#location_enabled#autosuggest_experiment_enabled:sections_greater_than_two"
+                            },
+                            "view_tab": {
+                                "url": "paytmmp://local_vertical?url=https://digital-search.paytm.com/digital-search/v1/search?userQuery=paytm&v3=true&lat=37.7940&long=-122.4070&sectionId=33",
+                                "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3051814/22462693323270352.png",
+                                "type": "image"
+                            },
+                            "view_tag": "how to"
+                        }
+                    ]
+                },
+                {
+                    "id": 9999,
+                    "views": [
+                        {
+                            "type": "sticky-text-header",
+                            "id": 9999,
+                            "title": "Search Pills",
+                            "meta_layout": {},
+                            "properties": {},
+                            "items": [
+                                {
+                                    "id": 0,
+                                    "name": "All",
+                                    "tag": "all",
+                                    "image_url": "",
+                                    "url_type": "",
+                                    "url": "https://digital-search.paytm.com/digital-search/v1/search?userQuery=paytm&v3=true&lat=37.7940&long=-122.4070&sectionId=0",
+                                    "layout": {},
+                                    "seourl": "",
+                                    "title": "",
+                                    "subtitle": "",
+                                    "ga_category": ""
+                                },
+                                {
+                                    "id": 9,
+                                    "name": "Services",
+                                    "tag": "services",
+                                    "image_url": "",
+                                    "url_type": "",
+                                    "url": "https://digital-search.paytm.com/digital-search/v1/search?userQuery=paytm&v3=true&lat=37.7940&long=-122.4070&sectionId=9",
+                                    "layout": {},
+                                    "seourl": "",
+                                    "title": "",
+                                    "subtitle": "",
+                                    "ga_category": ""
+                                },
+                                {
+                                    "id": 15,
+                                    "name": "Paytm Payments Bank",
+                                    "tag": "paytm payments bank",
+                                    "image_url": "",
+                                    "url_type": "",
+                                    "url": "https://digital-search.paytm.com/digital-search/v1/search?userQuery=paytm&v3=true&lat=37.7940&long=-122.4070&sectionId=15",
+                                    "layout": {},
+                                    "seourl": "",
+                                    "title": "",
+                                    "subtitle": "",
+                                    "ga_category": ""
+                                },
+                                {
+                                    "id": 70,
+                                    "name": "Money Transfer",
+                                    "tag": "money transfer",
+                                    "image_url": "",
+                                    "url_type": "",
+                                    "url": "https://digital-search.paytm.com/digital-search/v1/search?userQuery=paytm&v3=true&lat=37.7940&long=-122.4070&sectionId=70",
+                                    "layout": {},
+                                    "seourl": "",
+                                    "title": "",
+                                    "subtitle": "",
+                                    "ga_category": ""
+                                },
+                                {
+                                    "id": 52,
+                                    "name": "Offers For You",
+                                    "tag": "offers for you",
+                                    "image_url": "",
+                                    "url_type": "",
+                                    "url": "https://digital-search.paytm.com/digital-search/v1/search?userQuery=paytm&v3=true&lat=37.7940&long=-122.4070&sectionId=52",
+                                    "layout": {},
+                                    "seourl": "",
+                                    "title": "",
+                                    "subtitle": "",
+                                    "ga_category": ""
+                                },
+                                {
+                                    "id": 3,
+                                    "name": "Mini App Store",
+                                    "tag": "mini app store",
+                                    "image_url": "",
+                                    "url_type": "",
+                                    "url": "https://digital-search.paytm.com/digital-search/v1/search?userQuery=paytm&v3=true&lat=37.7940&long=-122.4070&sectionId=3",
+                                    "layout": {},
+                                    "seourl": "",
+                                    "title": "",
+                                    "subtitle": "",
+                                    "ga_category": ""
+                                },
+                                {
+                                    "id": 33,
+                                    "name": "How To",
+                                    "tag": "how to",
+                                    "image_url": "",
+                                    "url_type": "",
+                                    "url": "https://digital-search.paytm.com/digital-search/v1/search?userQuery=paytm&v3=true&lat=37.7940&long=-122.4070&sectionId=33",
+                                    "layout": {},
+                                    "seourl": "",
+                                    "title": "",
+                                    "subtitle": "",
+                                    "ga_category": ""
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "storefront_ui_type": "v1",
+            "layout": {
+                "bg_slider": "#F5F8FE",
+                "slider_bg_color": "#F5F9FE"
+            },
+            "funnel_source": "home_search"
+        },
+        "mall": {
+            "mall_header": "Other Results"
+        },
+        "user_query": "paytm"
+    }
+}
