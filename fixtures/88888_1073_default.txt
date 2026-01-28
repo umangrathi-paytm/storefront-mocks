@@ -25,7 +25,7 @@
                         {
                             "id": 100,
                             "type": "shortcut-widget",
-                            "title": "Did you mean?",
+                            "title": "Did you mean?v1",
                             "items": [
                                 {
                                     "id": 10019366,
@@ -35,8 +35,8 @@
                                     "seourl": "paytmmp://search?user_query=Paytm Postpaid",
                                     "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1098338/1663046617934.png",
                                     "layout": {
-                                        "bg_color": "#ffffff",
-                                        "label_bgcolor": "#F4F5F7"
+                                        "bg_color$": "#ffffff",
+                                        "label_bgcolor$": "#F4F5F7"
                                     },
                                     "experiment": {
                                         "id": "4#10#17",
@@ -406,7 +406,7 @@
                             "viewItems": [],
                             "datasources": [],
                             "meta_layout": {
-                                "border_color": "#e0e0e0"
+                                "border_color$": "#e0e0e0"
                             },
                             "search_term": "paytm",
                             "subtitle": "",
